@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+
+<suite name="APITestSuite">
+    <test name="phase1">
+        <groups>
+            <run>
+                <exclude name="blocked"/> 
+
+                <!--exclude name="core_down" --> 
+                <!--exclude name="cms_down" --> 
+
+                <exclude name="meeza" /> 
+
+
+            </run>
+        </groups>
+        <classes>
+          <class name="com.example.base.BaseTest"/>
+          <class name="com.example.tests.phase_1.FundTransferCreditTests"/>
+          <!--class name="com.example.tests.CheckStatusTests"-->
+          <!--class name="com.example.tests.AccountHistoryTests"-->
+          <!--class name="com.example.tests.phase_2.AccountHistoryTests"-->
+          <!--class name="com.example.tests.phase_3.AuthenticationTests"-->
+          <!--class name="com.example.tests.OnlineReturnTests"-->
+          <!--class name="com.example.tests.phase_1.AccountNameInquiryTests"-->
+          <!--class name="com.example.tests.phase_1.AccountDataInquiryTests"-->
+          <!--class name="com.example.tests.phase_4.FundTransferDebitTests"-->
+          <!--class name="com.example.tests.phase_4.AtmCashoutTests"-->
+
+
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,19 @@
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                              https://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+  <!-- Local repository inside the container -->
+  <localRepository>/root/.m2/repository</localRepository>
+
+  <mirrors>
+    <!-- Disable central mirror by pointing it to local repo -->
+    <mirror>
+      <id>internal-repo</id>
+      <mirrorOf>*</mirrorOf>
+      <url>file:///root/.m2/repository</url>
+    </mirror>
+  </mirrors>
+
+  <offline>true</offline>
+</settings>
